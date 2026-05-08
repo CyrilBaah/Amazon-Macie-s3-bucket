@@ -1,0 +1,5 @@
+customer_id,full_name,email,phone,last_login,country
+1001,John Example,john.example@demo.test,+1-202-555-0111,2026-05-01,USA
+1002,Sarah Sample,sarah.sample@demo.test,+44-7700-900111,2026-04-29,UK
+1003,Michael Training,michael.training@demo.test,+233-20-000-0000,2026-05-03,Ghana
+1004,Linda Fiction,linda.fiction@demo.test,+49-1512-000000,2026-04-25,Germany
